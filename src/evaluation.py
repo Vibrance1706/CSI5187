@@ -20,7 +20,7 @@ MODEL_NAME = "sentence-transformers/all-mpnet-base-v2"
 
 
 def evaluate_predictions(y_true, y_pred):
-    """Calculate classification metrics."""
+    """Calculates classification metrics."""
 
     return {
         "accuracy": float(accuracy_score(y_true, y_pred)),
@@ -104,7 +104,7 @@ def evaluate_model(split_type, model_type, embedding_model=None):
 # Obtain probabilities for the positive class (Yes = 1)
     positive_class_index = list(classifier.classes_).index(1)
     probabilities = classifier.predict_proba(model_input)[:, positive_class_index]
-# Apply the validation-selected decision threshold
+# Applies the validation-selected decision threshold
     predictions = (probabilities >= best_threshold).astype(int)
 
     print(f"Selected decision threshold: {best_threshold:.4f}")

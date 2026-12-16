@@ -35,7 +35,7 @@ def check_overlap(train_df, val_df, test_df, column):
 
 
 def split_dataset():
-    """Create reproducible stratified 70/15/15 partitions."""
+    """Creates reproducible stratified 70/15/15 partitions."""
 
     df = pd.read_csv(INPUT_PATH)
 

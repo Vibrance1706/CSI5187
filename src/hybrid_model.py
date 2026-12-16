@@ -138,8 +138,7 @@ def run_hybrid(split_type, embedding_model):
     print(f"Selected threshold: {threshold:.6f}")
     print(f"Optimized validation F1: {optimized_f1:.6f}")
 
-    # Model selection is complete.
-    # Load the test partition for final evaluation.
+ 
 
     test_df = pd.read_csv(split_dir / "test.csv")
     y_test = test_df["label"].to_numpy()
@@ -167,7 +166,6 @@ def run_hybrid(split_type, embedding_model):
     output_dir = OUTPUT_DIR / split_type
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    # Save the complete fitted hybrid model components.
 
     model_bundle = {
         "vectorizer": vectorizer,

@@ -15,11 +15,9 @@ RANDOM_STATE = 42
 N_CANDIDATES = 400
 
 
-def find_best_group_split(
-    df, group_fraction, target_fraction, total_records, seed
-):
+def find_best_group_split(df, group_fraction, target_fraction, total_records, seed):
     """
-    Generate group-disjoint candidate splits and select
+    To create Group-disjoint candidate splits and select
     the one closest to the desired size and label ratio.
     """
 
