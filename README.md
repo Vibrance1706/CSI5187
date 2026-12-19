@@ -82,7 +82,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-For CPU-only or alternative CUDA configurations, use the [PyTorch installation guide](https://pytorch.org/get-started/locally/) and adapt the CUDA-specific requirements as necessary. A fresh environment installation has not been independently verified.
+For CPU-only or alternative CUDA configurations, use the [PyTorch installation guide](https://pytorch.org/get-started/locally/) and adapt the CUDA-specific requirements as necessary. 
 
 ## Reproduce the Experiments
 
