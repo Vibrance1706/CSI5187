@@ -121,4 +121,3 @@ python -m ipykernel install --user --name nlp_ml --display-name "Python (nlp_ml)
 
 D. Oliveira et al., “Understanding Code Understandability Improvements in Code Reviews,” *IEEE Transactions on Software Engineering*, vol. 51, no. 1, 2025. [DOI: 10.1109/TSE.2024.3453783](https://doi.org/10.1109/TSE.2024.3453783).
 
-This is a separate educational classification study, not the original CODE-UP project. Consult the [original repository](https://github.com/codeupcrc/codeupcrc.github.io) for dataset attribution and reuse terms.
