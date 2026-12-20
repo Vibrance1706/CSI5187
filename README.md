@@ -108,8 +108,7 @@ Run `notebooks/dataset_exploration.ipynb` for exploratory analysis and `notebook
 python -m ipykernel install --user --name nlp_ml --display-name "Python (nlp_ml)"
 ```
 
-**Reproducibility:** Back up existing outputs before rerunning scripts. Preserve `results/error_analysis/qualitative_annotation_reviewed.csv`; its manual annotations are not regenerated automatically and may require reconciliation if predictions change. Existing results can be analyzed without retraining.
-
+**Reproducibility:** Back up existing outputs before rerunning scripts. Preserve `results/error_analysis/qualitative_annotation_reviewed.csv`; its manual annotations are not regenerated automatically.
 ## Limitations
 
 - One dataset and one partition configuration per strategy; no surrounding source-code or review context is supplied.
