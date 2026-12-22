@@ -2,6 +2,7 @@
 nlp_ml/
 venv/
 .venv/
+docs/
 
 # Python cache
 __pycache__/

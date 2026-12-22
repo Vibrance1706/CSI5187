@@ -82,8 +82,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-For CPU-only or alternative CUDA configurations, use the [PyTorch installation guide](https://pytorch.org/get-started/locally/) and adapt the CUDA-specific requirements as necessary. A fresh environment installation has not been independently verified.
-
+For CPU-only or alternative CUDA configurations, use the [PyTorch installation guide](https://pytorch.org/get-started/locally/) and adapt the CUDA-specific requirements as necessary. 
 ## Reproduce the Experiments
 
 Place the [original dataset TSV](https://github.com/codeupcrc/codeupcrc.github.io/blob/main/csv/dataset.tsv) at `data/raw/dataset.tsv`. Run the scripts from the repository root in this order:
@@ -108,7 +107,7 @@ Run `notebooks/dataset_exploration.ipynb` for exploratory analysis and `notebook
 python -m ipykernel install --user --name nlp_ml --display-name "Python (nlp_ml)"
 ```
 
-**Reproducibility:** Back up existing outputs before rerunning scripts. Preserve `results/error_analysis/qualitative_annotation_reviewed.csv`; its manual annotations are not regenerated automatically and may require reconciliation if predictions change. Existing results can be analyzed without retraining.
+**Reproducibility:** Back up existing outputs before rerunning scripts. Preserve `results/error_analysis/qualitative_annotation_reviewed.csv`; its manual annotations are not regenerated automatically.
 
 ## Limitations
 
@@ -121,5 +120,3 @@ python -m ipykernel install --user --name nlp_ml --display-name "Python (nlp_ml)
 ## Attribution
 
 D. Oliveira et al., “Understanding Code Understandability Improvements in Code Reviews,” *IEEE Transactions on Software Engineering*, vol. 51, no. 1, 2025. [DOI: 10.1109/TSE.2024.3453783](https://doi.org/10.1109/TSE.2024.3453783).
-
-This is a separate educational classification study, not the original CODE-UP project. Consult the [original repository](https://github.com/codeupcrc/codeupcrc.github.io) for dataset attribution and reuse terms.
